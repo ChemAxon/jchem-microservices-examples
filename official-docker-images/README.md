@@ -29,19 +29,19 @@ Follow the step-by-step setup below based on your intended setup.
 
 ### How to run
 
-#### With license file
+#### With license key
 
-1. Navigate to [license-file](./license-file)
-2. Put your `license.cxl` file to this folder, next to the docker compose file.
+1. Navigate to [license-key](./license-key)
+2. Fill `LICENSE_KEY` variable in `.env` file with your license key
 3. Check the JChem Microservices version in the `.env` file, and change it to the one you need
 4. Execute `docker-compose up`
 
 Read [below](#license-key-or-license-file) for more information.
 
-#### With license key
+#### With license file
 
-1. Navigate to [license-key](./license-key)
-2. Fill `LICENSE_KEY` variable in `.env` file with your license key
+1. Navigate to [license-file](./license-file)
+2. Put your `license.cxl` file to this folder, next to the docker compose file.
 3. Check the JChem Microservices version in the `.env` file, and change it to the one you need
 4. Execute `docker-compose up`
 
